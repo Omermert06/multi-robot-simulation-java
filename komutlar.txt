@@ -1,0 +1,20 @@
+# Gezegen Postacıları komutlar (tohum 565)
+ILERI 11
+SAG
+ILERI 1
+ILERI 1
+ILERI 4
+ILERI 1
+SAG
+ILERI 2
+SOL
+SOL
+ILERI 6
+ILERI 11
+ILERI 2
+SOL
+ILERI 6
+
+ILERI 1
+SAG
+ILERI 3   # açıklama
